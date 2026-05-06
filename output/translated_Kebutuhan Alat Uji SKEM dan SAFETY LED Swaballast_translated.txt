@@ -1,0 +1,123 @@
+KEBUTUHAN ALAT KINERJA LAMPU 和安全 LAMPU SWABABALLAST
+SNI IEC 62612:2016 和 SNI IEC 62560:2015
+编号 Nama Alat 标准 Komoditi 数量 UNIT Spesifikasi
+• 光谱波长精度：±0.3nm，波长再现性：±0.1nm
+• 样品扫描步长：±0.1nm
+• 色度坐标精度（Δx、Δy）：±0.002（标准A灯下）
+• 相关色温CCT：1,500K~100,000K，CCT 精度：±0.3%
+• 显色指数范围：0~100.0，精度：±(0.3%rd±0.3)
+• 光通量范围：0.01-200,000lm；光度线性精度：±0.5%
+KEPMEN ESDM RI 编号 • 杂散光：<0.015%(600nm) 和 <0.03%(435nm)
+1 台高精度CCD 光谱仪 (LMS-9000C) 135.K/EK.07/DJE/2022 LED 镇流器 1 台 • 积分时间：0.1~10,000ms
+SNI IEC 62612:2016、SNI IEC 62717:2015 • 可测量积分球内外温度
+• 通量测试方法：光谱、光度测量和带有光度修正的光谱测量
+• 系统包括辅助灯装置，软件包括自
+吸收系数修正功能。
+• 可测量积分球内外温度。
+• 通过USB 线与PC 连接。英文版软件可以在Win7、Win8、
+Win10、Win11（微软认证驱动）。
+• LM-79 光度、色度和电量报告可导出为 PDF 格式并
+LED光学维护测试报告可导出Excel或PDF。
+阿拉特·乌吉·兰普
+详细说明
+输入 Tegangan 1 相 220 VAC 50 Hz
+2 LED 老化和寿命测试架 SNI IEC 62560:2015、SNI IEC 6096:2009 LED 镇流器 1 单元 4 层 min @20 titik Uji / 层
+配件 宇治 E10、E12、E14、E27
+带监控瓦特、电压、频率、安培的面板控制
+框架尺寸 300 x 150 x 50 厘米
+安全 LAMPU SWABABAST
+GO/NOT-GO dengan kaki lampu E27 压力表：
+7006-27B
+E27 灯头“Go”量规
+7006-28A
+E27 灯头“不通”量规
+E27S1 灯头“Go”量规
+7006-27C
+3 SNI IEC 62560:2015 LED 镇流器 1 单元 7006-50
+E27 灯头接触量规
+7006-51-A
+E27灯头防误触压力表
+7006-51
+E27灯头防误触规51*39
+IEC60968图2
+E27灯头扭力测试仪
+4 Gauge Go/Not-Go dengan kaki lampu E11: SNI IEC 62560:2015 LED 镇流器 1 单元 7006-6
+“走吧”
+测量通过/不通过 dengan kaki lampu E12：
+7006-27H
+“走吧”
+7006-28C
+5 “不通过” SNI IEC 62560:2015 LED 镇流器 1 台
+7006-27J
+补充“走”
+7006-32
+接触式量具
+测量通过/不通过 dengan kaki lampu E14：
+“走吧”
+7006-27F
+7006-28B
+“不去”
+7006-55
+6 E14 灯头防止意外接触量规 SNI IEC 62560:2015 LED 镇流器 1 件
+7006-27G
+E14S1 灯头“Go”测量仪
+7006-54
+E14灯头接触量规
+IEC60968图2
+E14灯头扭力测试仪
+
+测量通过/不通过 dengan kaki lampu E17：
+“走”7006-27K
+7 “不通过” SNI IEC 62560:2015 LED 镇流器 1 单元 7006-28F
+接触式量规 7006-26D
+Go/Not-Go 仪表 dengan kaki lampu E26: 7006-27D
+“行”7006-29L
+《不去》7006-29A
+E26d 灯头防意外接触量规 7006-29
+8 SNI IEC 62560:2015 LED 镇流器 1 台
+E26 灯头接触量规 7006-29B
+E26d 灯头参考直径 23mm“Go”量规/7006-29C
+E26d 灯头参考直径 13.2mm “Go”量规 7006-29D
+E26d 灯头参考直径 10.4mm “Go”量规 7006-27E
+9 规格 Go/Not-Go dengan kaki lampu GU10 SNI IEC 62560:2015 LED 镇流器 1 单元 7006-121
+10 号 Go/Not-Go dengan kaki lampu GZ10 SNI IEC 62560:2015 LED 镇流器 1 单元 7006-120
+测量通过/不通过 dengan kaki lampu GX53：
+“通过”和“不通过”压力表 7006-142
+“不走”压力表 7006-142D
+11 SNI IEC 62560:2015 LED 镇流器 1 台
+用于检查盖帽键槽的“通过”和“不通过”量规 7006-142E
+用于检查盖帽键槽的“Not Go”量规 7006-142F
+测量通过/不通过 dengan kaki lampu B15d：
+7006-4A
+插入量规
+张力计
+7006-4B
+12 SNI IEC 62560:2015 LED 镇流器 1 单元 7006-10
+“不去”衡量标准
+7006-11
+“走”计
+IEC60968图3
+扭力测试仪
+测量仪 Go/Not-Go dengan kaki lampu B22d
+7006-4A
+插入量规
+张力计
+7006-4B
+13 SNI IEC 62560:2015 LED 镇流器 1 单元 7006-3
+验收标准
+7006-17A
+BY22d 灯头“Go”测量仪
+IEC60968图3
+扭力测试仪
+数字扭转计 dengan variabel gauge/kaki lampu：
+B15d
+B22d
+E11
+E12
+14 SNI IEC 62560:2015 LED 镇流器 1 单元 IEC60432-1
+E14
+E17
+E26
+E27
+GX53
+15 火花测试仪和盒子 akrilik (pengujian kegagalan) SNI IEC 62560:2015 LED swaballast 1 单元 IEC60432-2
